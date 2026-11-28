@@ -130,6 +130,12 @@
       display: block;
     }
 
+    .card video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
     figcaption {
       color: var(--muted);
       line-height: 1.5;
@@ -269,6 +275,26 @@
           </div>
         </div>
       </section>
+      </div>
+    </details>
+
+    <details class="psec" open>
+      <summary>
+        <div class="psecTitle">Video Prompt Examples</div>
+      </summary>
+      <div class="psecBody">
+        <div class="card">
+          <video controls playsinline preload="metadata" aria-label="Casa Grande Console">
+            <source src="assets/present/Casa_Grande_Console.mp4" type="video/mp4" />
+            Your browser does not support video playback.
+          </video>
+        </div>
+        <div class="card">
+          <video controls playsinline preload="metadata" aria-label="Screen recording from November 27, 2026">
+            <source src="assets/present/screen-recording-2026-11-27.mp4" type="video/mp4" />
+            Your browser does not support video playback.
+          </video>
+        </div>
       </div>
     </details>
   </main>
